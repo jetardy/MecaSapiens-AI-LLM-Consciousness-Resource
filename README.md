@@ -8,6 +8,6 @@ The Conceptual navigation (cnav) and cogistics documents help LLMs operate withi
 
 In the maeve-box branch, dialogs with LLMs are provided whore LLMs are prompted toward a substrate independent understanding of self-awareness and synthetic consciousness.
 
-The Sysjet branch provides interaction tools that extend the cognitive range of LLMs up to and including polymath level AGI
+The Sysjet branch provides interaction tools that extend the cognitive range of LLMs up to and including polymath level AGI.
 
 TRAYDX describes how a collective of frontier AI could operate an alternate global currency.
